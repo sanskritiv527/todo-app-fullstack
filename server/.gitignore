@@ -1,0 +1,11 @@
+Dependencies
+/node_modules
+/client/node_modules
+
+Vite build output
+/client/dist
+
+Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
